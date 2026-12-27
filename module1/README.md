@@ -569,19 +569,6 @@ In scientific research, version control helps researchers manage source code, ex
 - `git push` – Upload local commits to a remote repository.
 - `git pull` – Retrieve and integrate changes from a remote repository.
 
-**Practical Activity: Creating a Research Repository**
-
-Students will:
-
-1. Create a GitHub repository for their research project.
-2. Initialize and connect a local Git repository.
-3. Add source code, experimental configurations, and documentation.
-4. Commit changes with meaningful commit messages.
-5. Push the repository to GitHub.
-6. Maintain a README file describing the project and how to reproduce the experiments.
-
-> Git and GitHub are introduced as supporting tools for managing research artifacts, not as a separate software development subject.
-
 
 ---
 
@@ -610,7 +597,7 @@ This case study investigates how the choice of database backend—an in-memory d
   - Open the terminal in WebStorm/IntelliJ.
   - Execute `npm init -y`.
   - Create a `/src` folder for the source code.
-- Create a `hello-world.js` file and write the following code:
+- Make a `hello-world.js` file and write the following code:
 
 ```javascript
 console.log('Hello world.');
@@ -623,23 +610,25 @@ console.log('Hello world.');
 Basic Steps
 1. Initialize a new repository on GitHub.
 2. Initialize the local project directory as a Git repository:
-   git init
 
-
+    git init
 3. Add the project files:
-   git add .
-
+   
+    git add .
 
 4. Commit the initial project:
-   git commit -m "Initial project setup"
+   
+    git commit -m "Initial project setup"
 
 
 5. Connect the local repository to the GitHub repository:
-   git remote add origin <repository-url>
+   
+    git remote add origin <repository-url>
 
 
 6. Push the project to GitHub:
-   git push -u origin main
+   
+    git push -u origin main
 
 
 After implementing and testing the RESTful API, students should maintain their project using Git and GitHub.
