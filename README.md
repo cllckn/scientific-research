@@ -72,15 +72,14 @@ Upon successful completion of this course, students will be able to:
 
 ### Module 2: Experimental Research in Information Technology
 
-- Experimental Research in Information Technology
-  - Key Components of Experimental Research
-  - Types of Experimental Research in Information Technology
-  - Experimental Design and Research Methodology
-  - Independent, Dependent, and Control Variables
-  - Experimental Scenarios and Workload Design
-  - Baselines and Controlled Experiments
-  - Repeated Measurements and Measurement Variability
-  - Validity and Threats to Validity
+- Key Components of Experimental Research
+- Types of Experimental Research in Information Technology
+- Experimental Design and Research Methodology
+- Independent, Dependent, and Control Variables
+- Experimental Scenarios and Workload Design
+- Baselines and Controlled Experiments
+- Repeated Measurements and Measurement Variability
+- Validity and Threats to Validity
 
 **Case Study 1 (Part A): Research Problem Identification and Experimental Design**
 
@@ -92,55 +91,54 @@ Upon successful completion of this course, students will be able to:
 - Defining experimental scenarios and workload configurations
 - Establishing baseline measurements
 - Preparing an experimental methodology
-
-**Practical Outcome:** Research problem statement, research questions, hypotheses, and experimental design for Case Study 1.
+- Hands-on exercises
 
 ---
 
 ### Module 3: Scientific Publications, Research Manuscripts, and Experimental Evaluation of a RESTful Service
 
-**Scientific Publications in IT**
+- **Scientific Publications in IT**
 
-- Terminology: manuscript, article, journal, and conference proceedings
-- Role and purpose of scientific publications
-- Types of scientific publications in IT
-- Scientific literature search and selection
-- Critical reading and comparison of scientific publications
-- Identifying research gaps and opportunities
+  - Terminology: manuscript, article, journal, and conference proceedings
+  - Role and purpose of scientific publications
+  - Types of scientific publications in IT
+  - Scientific literature search and selection
+  - Critical reading and comparison of scientific publications
+  - Identifying research gaps and opportunities
 
-**Scientific Research Tools and Resources**
+- **Scientific Research Tools and Resources**
 
-- Digital libraries:
-  - IEEE Xplore
-  - ACM Digital Library
-  - Google Scholar
-- Indexing databases:
-  - Web of Science (WoS)
-  - Scopus
-- Reference management tools:
-  - Mendeley
-  - Zotero (optional)
+  - Digital libraries:
+    - IEEE Xplore
+    - ACM Digital Library
+    - Google Scholar
+  - Indexing databases:
+    - Web of Science (WoS)
+    - Scopus
+  - Reference management tools:
+    - Mendeley
+    - Zotero (optional)
 
-**Standard Structure of an IT Research Manuscript**
+- **Standard Structure of an IT Research Manuscript**
 
-- Title
-- Abstract
-- Keywords
-- Introduction
-- Related Work / Literature Review
-- Methodology / Proposed System or Approach
-- Experimental Setup and Evaluation Methodology
-- Results and Discussion
-- Conclusion and Future Work
-- References
+  - Title
+  - Abstract
+  - Keywords
+  - Introduction
+  - Related Work / Literature Review
+  - Methodology / Proposed System or Approach
+  - Experimental Setup and Evaluation Methodology
+  - Results and Discussion
+  - Conclusion and Future Work
+  - References
 
-**Scientific Writing Tools**
+- **Scientific Writing Tools**
 
-- Scientific writing principles and academic language
-- Word processor templates for scientific manuscripts
-- LaTeX fundamentals
-- Overleaf for collaborative scientific writing
-- Citation and reference management
+  - Scientific writing principles and academic language
+  - Word processor templates for scientific manuscripts
+  - LaTeX fundamentals
+  - Overleaf for collaborative scientific writing
+  - Citation and reference management
 
 **Case Study 1 (Part B): Experimental Implementation and Performance Evaluation of a RESTful Service**
 
@@ -173,37 +171,35 @@ Upon successful completion of this course, students will be able to:
   - Preparing figures and tables
   - Managing references and citations
   - Writing a scientific research article using a word processor template and reference management software
-  - Hands-on exercises
 
-**Practical Outcome:** An implemented experimental testbed, collected performance measurements, statistical analysis, and initial sections of a scientific research manuscript.
 
 ---
 
 ### Module 4: Academic Publication Process and Data-Driven Research in IT
 
-**Academic Publication Process**
+- **Academic Publication Process**
 
-- Academic publication workflow
-  - Identifying appropriate journals and conferences
-  - Paper submission systems
-  - Peer-review process
-  - Reviewer comments and revisions
-  - Editorial decisions (accept, revise, reject)
-- Ethical considerations in academic publishing
-- Plagiarism, citation practices, and responsible use of AI-based tools
-- Writing and formatting a research paper using LaTeX and Overleaf
+  - Academic publication workflow
+    - Identifying appropriate journals and conferences
+    - Paper submission systems
+    - Peer-review process
+    - Reviewer comments and revisions
+    - Editorial decisions (accept, revise, reject)
+  - Ethical considerations in academic publishing
+  - Plagiarism, citation practices, and responsible use of AI-based tools
+  - Writing and formatting a research paper using LaTeX and Overleaf
 
-**Case Study 2: Data-Driven and Algorithmic Research in IT**
+- **Case Study 2: Data-Driven and Algorithmic Research in IT**
 
-- Data-driven research in Information Technology
-- Introduction to Machine Learning
-- General framework for developing ML-based systems
-- Dataset selection and exploration
-- Data preprocessing and feature selection
-- Training, validation, and test datasets
-- Model evaluation and performance metrics
-- Overfitting and underfitting
-- Experimental comparison of machine learning algorithms
+  - Data-driven research in Information Technology
+  - Introduction to Machine Learning
+  - General framework for developing ML-based systems
+  - Dataset selection and exploration
+  - Data preprocessing and feature selection
+  - Training, validation, and test datasets
+  - Model evaluation and performance metrics
+  - Overfitting and underfitting
+  - Experimental comparison of machine learning algorithms
 
 **Practical Activities**
 
@@ -213,28 +209,27 @@ Upon successful completion of this course, students will be able to:
 - Analysing and visualizing experimental results
 - Interpreting findings and drawing research conclusions
 
-**Practical Outcome:** A small-scale data-driven research experiment involving machine learning model implementation, evaluation, and comparative analysis.
 
 ---
 
 ### Module 5: Research Impact, Responsible Research, and Performance Evaluation of Big Data Systems
 
-**Research Impact and Evaluation Metrics**
+- **Research Impact and Evaluation Metrics**
 
-- Research impact and evaluation metrics
-- Citation metrics and h-index
-- Journal and conference indexing and evaluation
-- Scientific visibility and dissemination of research findings
+  - Research impact and evaluation metrics
+  - Citation metrics and h-index
+  - Journal and conference indexing and evaluation
+  - Scientific visibility and dissemination of research findings
 
-**Ethics and Responsible Research in Information Technology**
+- **Ethics and Responsible Research in Information Technology**
 
-- Research integrity and responsible conduct of research
-- Data privacy and protection
-- Ethical use of datasets
-- Plagiarism and proper attribution
-- Responsible use of AI-based research tools
-- Reproducibility and transparent reporting
-- Limitations and threats to research validity
+  - Research integrity and responsible conduct of research
+  - Data privacy and protection
+  - Ethical use of datasets
+  - Plagiarism and proper attribution
+  - Responsible use of AI-based research tools
+  - Reproducibility and transparent reporting
+  - Limitations and threats to research validity
 
 **Case Study 3: Performance Evaluation of an Example Big Data Analytics System**
 
@@ -250,8 +245,6 @@ Upon successful completion of this course, students will be able to:
 - Comparing different processing configurations
 - Analysing experimental results
 - Visualizing and interpreting performance measurements
-
-**Practical Outcome:** A small-scale performance evaluation of a data-processing pipeline, including experimental measurements, analysis, and interpretation.
 
 ---
 
